@@ -1,1 +1,1 @@
-Welcome to the stock wiki!
+This is for the stock retrospect record
